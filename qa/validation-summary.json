@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "petId": "deepseek-whale-girl",
+  "spriteVersionNumber": 2,
+  "validatedOn": "2026-08-14",
+  "validatedAgainstCodexDesktop": "26.803.10989.0",
+  "atlas": {
+    "columns": 8,
+    "rows": 11,
+    "cellWidth": 192,
+    "cellHeight": 208,
+    "width": 1536,
+    "height": 2288,
+    "format": "WEBP",
+    "mode": "RGBA"
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [],
+    "transparentRgbResiduePixels": 0,
+    "jumpScaleFix": "pass",
+    "horizontalDirectionBlindGate": "pass-3-of-3",
+    "verticalDirectionBlindGate": "pass-3-of-3",
+    "finalVisualReview": "pass"
+  },
+  "spritesheetSha256": "CE4935DD8F029F34A81610FD13D095662F07E8CBC8E8E1C3CB876DEDAB6FCA15"
+}
